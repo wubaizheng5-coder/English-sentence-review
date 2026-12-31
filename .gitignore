@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/cards/
+data/sentences.csv
+data/review_log.csv
+data/practice_log.csv
