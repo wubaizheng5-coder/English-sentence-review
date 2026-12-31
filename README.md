@@ -136,4 +136,4 @@ WorkBuddy 里可以挂一条每天 08:30 的定时任务，提示词示例：
 
 ## License
 
-MIT（可自行添加 `LICENSE` 文件）。
+MIT，见 [LICENSE](LICENSE)。
